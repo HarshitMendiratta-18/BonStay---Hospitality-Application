@@ -1,0 +1,22 @@
+.home-card {
+  background-image: url('./back.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 50rem;
+  max-width: 90%;
+  margin: 150px auto;
+  padding: 50px;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  border-radius: 8px;
+}
+
+.card-text {
+  font-family: "cursive";
+  font-weight: 700; 
+  font-size: larger; 
+  color: #3b2314;  
+  text-align: center;
+  line-height: 1.6;
+}

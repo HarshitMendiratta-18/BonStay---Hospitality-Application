@@ -1,38 +1,33 @@
-.App {
-  text-align: center;
+.navbar-brand {
+  color: white !important;
+  font-family: cursive;
+}
+.bg-custom {
+  background-color: #5c3b31 !important;
+}
+.nav-link {
+  color: white !important; 
+}
+.nav-link:hover {
+  opacity: 0.8;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Premium Review Capsule Styling */
+.review-capsule {
+  border: 1px solid #dcd4cc;
+  border-radius: 20px;
+  background-color: #f8f5f2;
+  font-size: 15px;
+  color: #5c3b31;
+  font-weight: 500;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  padding: 10px 20px;
+  cursor: default;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.review-capsule:hover {
+  background-color: #ebe3dd;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
